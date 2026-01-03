@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Letter For You 💌</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #0c042e 0%, #100748 60%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Caveat', cursive;
+    }
+
+    .letter {
+      position: relative;
+      width: 90%;
+      max-width: 520px;
+      padding: 35px 30px;
+      border-radius: 16px;
+
+      background:
+        linear-gradient(to bottom, rgba(182, 163, 108, 0.96), rgba(255,255,255,0.92)),
+        repeating-linear-gradient(
+          0deg,
+          rgba(0,0,0,0.015),
+          rgba(0,0,0,0.015) 1px,
+          transparent 1px,
+          transparent 3px
+        );
+
+      box-shadow:
+        0 20px 40px rgba(0,0,0,0.6),
+        inset 0 0 0 1px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      text-align: center;
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px;
+      color: #222;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 2;
+      color: #333;
+      margin-bottom: 18px;
+    }
+
+    .signature {
+      margin-top: 25px;
+      text-align: right;
+      font-size: 20px;
+    }
+
+    /* Floating elements */
+    .float {
+      position: absolute;
+      font-size: 18px;
+      opacity: 0.75;
+      animation: floatUp 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .heart {
+      bottom: 25px;
+      left: 25px;
+    }
+
+    .heart2 {
+      bottom: 70px;
+      right: 40px;
+      animation-delay: 2s;
+    }
+
+    .star {
+      top: 45%;
+      right: 20px;
+      animation-delay: 1s;
+    }
+
+    @keyframes floatUp {
+      0%   { transform: translateY(0); opacity: 0.6; }
+      50%  { transform: translateY(-14px); opacity: 0.9; }
+      100% { transform: translateY(0); opacity: 0.6; }
+    }
+
+    .next-btn {
+      display: block;
+      margin: 30px auto 0;
+      padding: 12px 26px;
+      font-family: 'DM Serif Display', serif;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #1d0c5b;
+      color: #cfc16e;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .next-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255,215,0,0.3);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="letter">
+    <h1>Happy Birthday Aunty g!!🎀</h1>
+
+    <p>
+      I don’t really know how to start this, so I’ll just say it honestly.
+      You matter more than you realize, and today deserved something that
+      felt a little different… something made just for you.
+    </p>
+
+    <p>
+      May allah bless you, your every wishes and dua come true, hope you win all the inner battles you don't talk about, you desevres best of this world,
+       I wanted to remind you how much you matter 
+       Not just today — but always.
+       A small reminder that you’re appreciated, cared
+      about, and thought of — even from miles away.well there are more things but i dont know how to express ig, but i just wanna say you are perfect the way you are, always stay happy and healty.
+      Hope this new chapter of your life will be full of happiness,love,care and everything you want. 
+    </p>
+
+    <p>
+      I hope this made you smile, even just a little. And if it did,
+      then it did exactly what it was meant to do.
+    </p>
+
+    <div class="signature">
+      — Always cheering for you 🦒
+    </div>
+
+    <button class="next-btn" onclick="window.location.href='thankyou.html'">
+      one last thing 👉🏻
+    </button>
+  </div>
+
+</body>
+</html>

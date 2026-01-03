@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You’ve Got Mail 💌</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #13044b 0%, #10135c 70%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'DM Serif Display', serif;
+      overflow: hidden;
+    }
+
+    .wrapper {
+      text-align: center;
+      color: #dfd7a8;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      font-size: 26px;
+    }
+
+    /* Envelope container */
+    .envelope {
+      position: relative;
+      width: 260px;
+      height: 170px;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .envelope:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Envelope body */
+    .env-body {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: #e6ad57d9;
+      border-radius: 0 0 12px 12px;
+      z-index: 1;
+    }
+
+    /* Envelope flap */
+    .env-flap {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: #f5be7f;
+      clip-path: polygon(0 0, 50% 55%, 100% 0);
+      transform-origin: top;
+      transition: transform 0.6s ease;
+      z-index: 3;
+    }
+
+    /* Letter peeking */
+    .letter {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      width: calc(100% - 20px);
+      height: 120px;
+      background: #dcb969;
+      border-radius: 6px;
+      z-index: 2;
+      transition: transform 0.6s ease;
+    }
+
+    /* Open state */
+    .open .env-flap {
+      transform: rotateX(180deg);
+    }
+
+    .open .letter {
+      transform: translateY(-80px);
+    }
+
+    .hint {
+      margin-top: 25px;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <h2>Tap to open🎀</h2>
+
+    <div class="envelope" onclick="openEnvelope()">
+      <div class="env-flap"></div>
+      <div class="letter"></div>
+      <div class="env-body"></div>
+    </div>
+
+    <div class="hint">
+      Something special is inside 🎀
+    </div>
+  </div>
+
+  <script>
+    function openEnvelope() {
+      const env = document.querySelector('.envelope');
+      env.classList.add('open');
+
+      setTimeout(() => {
+        window.location.href = 'letter.html';
+      }, 1200);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* Reset box-sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body styling with background color (you can change later to image) */
+body {
+  height: 100vh;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #191e3b; /* dark Gotham vibe */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Container card */
+.container {
+  text-align: center;
+  background: rgba(15, 18, 43, 0.9); /* semi-transparent glass */
+  padding: 40px;
+  border-radius: 28px;
+  box-shadow: 0 0 40px rgba(245, 197, 66, 0.25);
+  max-width: 380px;
+  width: 90%;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+h1 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+/* Countdown numbers */
+#countdown {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #f5c542;
+  margin-bottom: 15px;
+  text-shadow: 0 0 8px rgba(245,197,66,0.7), 0 0 12px rgba(245,197,66,0.5);
+}
+
+/* Note text */
+.note {
+  font-size: 14px;
+  color: #d6d6d6;
+  margin-bottom: 25px;
+}
+
+/* Button styling */
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #f5c542;
+  color: #0d0f1a;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: none; /* only shows at midnight */
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(245,197,66,1), 0 0 40px rgba(245,197,66,0.5);
+}
+
+/* 🦇 Floating bats */
+.bat {
+  position: absolute;
+  font-size: 22px;
+  opacity: 0.8;
+  animation: float 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Individual bat positions */
+.bat1 { top: 5%; left: 5%; }
+.bat2 { top: 8%; right: 10%; animation-delay: 1s; }
+.bat3 { bottom: 6%; left: 5%; animation-delay: 2s; }
+.bat4 { bottom: 7%; right: 5%; animation-delay: 3s; }
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
